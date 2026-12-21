@@ -1,0 +1,5 @@
+﻿row_type,drug_class,year,scope,prescription_days,ingredient,regimen,tablets_28days,dosing_days,dispensing_points,person_months,share,drug_copay_jpy,visit_copay_jpy,dispensing_copay_jpy,total_copay_jpy,drug_share_pct,fy2024_total_copay_jpy,total_change_pct
+ingredient,LEP,2014,combined,28,DRSP/EE,cyclic,28,28,81,689116.4142857143,0.2954191979386977,,,,,,,
+ingredient,LEP,2014,combined,28,NET/EE 0.02,cyclic,21,21,71,423234.4285714286,0.18143752323504397,,,,,,,
+ingredient,LEP,2014,combined,28,NET/EE 0.035,cyclic,21,21,71,1220322.2504761904,0.5231432788262583,,,,,,,
+weighted,LEP,2014,combined,28,all,all,,,73.95419197938698,2332673.0933333333,1.0,2123.1855973258193,576.0,467.8625759381609,3167.04817326398,67.03988954919024,2021.4378198544525,-36.17281110785423

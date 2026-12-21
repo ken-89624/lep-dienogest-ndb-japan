@@ -1,0 +1,19 @@
+# Downloaded workbooks and archives never belong in this repository.
+/data/
+*.xlsx
+*.xls
+*.zip
+
+# Retain only the small, reproducible CSV tables.
+/output/*
+!/output/tables/
+/output/tables/*
+!/output/tables/*.csv
+matplotlib_cache/
+_work/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+._*

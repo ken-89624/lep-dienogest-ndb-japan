@@ -1,0 +1,20 @@
+﻿item,year,points,article,source_filename
+revisit,2014,72,A001,mhlw_医科点数表_H26_第1部_0000041341.pdf
+outpatient_management,2014,52,A001 注8,mhlw_医科点数表_H26_第1部_0000041341.pdf
+prescription,2014,68,F400 3,mhlw_医科点数表_H26_第5部_0000041347.pdf
+pharmacy_basic,2014,41,調剤 00 / 1,mhlw_調剤点数表_H26_0000039461.pdf
+revisit,2024,75,A001,mhlw_医科点数表_R6_001251499.pdf
+outpatient_management,2024,52,A001 注8,mhlw_医科点数表_R6_001251499.pdf
+prescription,2024,60,F400 3,mhlw_医科点数表_R6_001251499.pdf
+pharmacy_basic,2024,45,調剤 00 / 1,mhlw_調剤点数表_R6_001218733.pdf
+dispensing_28,2014,81,調剤料 内服 22–30日,mhlw_調剤点数表_H26_0000039461.pdf
+dispensing_84,2014,89,調剤料 内服 31日以上,mhlw_調剤点数表_H26_0000039461.pdf
+history,2014,41,薬剤服用歴管理指導料,mhlw_調剤点数表_H26_0000039461.pdf
+history_alternative,2014,34,薬剤服用歴管理指導料 手帳なし等,mhlw_調剤点数表_H26_0000039461.pdf
+preparation,2024,24,薬剤調製料 内服,mhlw_調剤点数表_R6_001218733.pdf
+management_28,2024,50,調剤管理料 15–28日,mhlw_調剤点数表_R6_001218733.pdf
+management_84,2024,60,調剤管理料 29日以上,mhlw_調剤点数表_R6_001218733.pdf
+guidance,2024,45,服薬管理指導料 3か月以内再来・手帳あり,mhlw_調剤点数表_R6_001218733.pdf
+guidance_alternative,2024,59,服薬管理指導料 その他,mhlw_調剤点数表_R6_001218733.pdf
+gynecological_management,2024,250,B001 30,mhlw_医科点数表_R6_001251499.pdf
+dispensing_21,2014,71,調剤料 内服 15–21日,mhlw_調剤点数表_H26_0000039461.pdf

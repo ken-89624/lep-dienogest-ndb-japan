@@ -1,0 +1,265 @@
+﻿scope,month,group,status,quantity,masked_cells,originator_quantity,originator_share,sex_scope
+combined,2024-04,DNG0.5,generic,6968096.0,0,363594.0,0.049592113141717666,all sexes; monthly source has no sex breakdown
+combined,2024-04,DNG0.5,originator,363594.0,0,363594.0,0.049592113141717666,all sexes; monthly source has no sex breakdown
+combined,2024-04,DNG0.5,selective_originator,0.0,0,363594.0,0.049592113141717666,all sexes; monthly source has no sex breakdown
+combined,2024-04,DNG1,generic,16276076.0,1,446443.0,0.02669711423261053,all sexes; monthly source has no sex breakdown
+combined,2024-04,DNG1,originator,446443.0,0,446443.0,0.02669711423261053,all sexes; monthly source has no sex breakdown
+combined,2024-04,DNG1,selective_originator,0.0,0,446443.0,0.02669711423261053,all sexes; monthly source has no sex breakdown
+combined,2024-04,DRSP/EE cyclic,generic,7217369.0,0,850328.0,0.10539909964392565,all sexes; monthly source has no sex breakdown
+combined,2024-04,DRSP/EE cyclic,originator,850328.0,0,850328.0,0.10539909964392565,all sexes; monthly source has no sex breakdown
+combined,2024-04,NET/EE,generic,8741180.0,0,749462.0,0.07896852499546396,all sexes; monthly source has no sex breakdown
+combined,2024-04,NET/EE,originator,749462.0,0,749462.0,0.07896852499546396,all sexes; monthly source has no sex breakdown
+combined,2024-04,NET/EE,selective_originator,0.0,0,749462.0,0.07896852499546396,all sexes; monthly source has no sex breakdown
+combined,2024-05,DNG0.5,generic,7036774.0,0,348183.5,0.047147664695429865,all sexes; monthly source has no sex breakdown
+combined,2024-05,DNG0.5,originator,348183.5,0,348183.5,0.047147664695429865,all sexes; monthly source has no sex breakdown
+combined,2024-05,DNG0.5,selective_originator,0.0,0,348183.5,0.047147664695429865,all sexes; monthly source has no sex breakdown
+combined,2024-05,DNG1,generic,15771675.0,1,464943.5,0.02863548835615002,all sexes; monthly source has no sex breakdown
+combined,2024-05,DNG1,originator,464943.5,0,464943.5,0.02863548835615002,all sexes; monthly source has no sex breakdown
+combined,2024-05,DNG1,selective_originator,0.0,0,464943.5,0.02863548835615002,all sexes; monthly source has no sex breakdown
+combined,2024-05,DRSP/EE cyclic,generic,7260954.0,0,825211.0,0.10205220892722322,all sexes; monthly source has no sex breakdown
+combined,2024-05,DRSP/EE cyclic,originator,825211.0,0,825211.0,0.10205220892722322,all sexes; monthly source has no sex breakdown
+combined,2024-05,NET/EE,generic,8585747.0,0,694161.0,0.07480257347378876,all sexes; monthly source has no sex breakdown
+combined,2024-05,NET/EE,originator,694161.0,0,694161.0,0.07480257347378876,all sexes; monthly source has no sex breakdown
+combined,2024-05,NET/EE,selective_originator,0.0,0,694161.0,0.07480257347378876,all sexes; monthly source has no sex breakdown
+combined,2024-06,DNG0.5,generic,7447605.0,0,366922.0,0.04695383354616345,all sexes; monthly source has no sex breakdown
+combined,2024-06,DNG0.5,originator,366922.0,0,366922.0,0.04695383354616345,all sexes; monthly source has no sex breakdown
+combined,2024-06,DNG0.5,selective_originator,0.0,0,366922.0,0.04695383354616345,all sexes; monthly source has no sex breakdown
+combined,2024-06,DNG1,generic,16500826.0,1,470622.0,0.027730220780218636,all sexes; monthly source has no sex breakdown
+combined,2024-06,DNG1,originator,470622.0,1,470622.0,0.027730220780218636,all sexes; monthly source has no sex breakdown
+combined,2024-06,DNG1,selective_originator,0.0,0,470622.0,0.027730220780218636,all sexes; monthly source has no sex breakdown
+combined,2024-06,DRSP/EE cyclic,generic,7346848.0,0,821020.0,0.10051827478113015,all sexes; monthly source has no sex breakdown
+combined,2024-06,DRSP/EE cyclic,originator,821020.0,0,821020.0,0.10051827478113015,all sexes; monthly source has no sex breakdown
+combined,2024-06,NET/EE,generic,8648569.0,0,695017.0,0.07438439588397859,all sexes; monthly source has no sex breakdown
+combined,2024-06,NET/EE,originator,695017.0,0,695017.0,0.07438439588397859,all sexes; monthly source has no sex breakdown
+combined,2024-06,NET/EE,selective_originator,0.0,0,695017.0,0.07438439588397859,all sexes; monthly source has no sex breakdown
+combined,2024-07,DNG0.5,generic,8198429.0,0,395580.0,0.04602974002005351,all sexes; monthly source has no sex breakdown
+combined,2024-07,DNG0.5,originator,395580.0,0,395580.0,0.04602974002005351,all sexes; monthly source has no sex breakdown
+combined,2024-07,DNG0.5,selective_originator,0.0,0,395580.0,0.04602974002005351,all sexes; monthly source has no sex breakdown
+combined,2024-07,DNG1,generic,17595996.5,1,492287.0,0.027215794135468964,all sexes; monthly source has no sex breakdown
+combined,2024-07,DNG1,originator,492287.0,0,492287.0,0.027215794135468964,all sexes; monthly source has no sex breakdown
+combined,2024-07,DNG1,selective_originator,0.0,0,492287.0,0.027215794135468964,all sexes; monthly source has no sex breakdown
+combined,2024-07,DRSP/EE cyclic,generic,8077789.0,0,863561.0,0.0965806058369262,all sexes; monthly source has no sex breakdown
+combined,2024-07,DRSP/EE cyclic,originator,863561.0,0,863561.0,0.0965806058369262,all sexes; monthly source has no sex breakdown
+combined,2024-07,NET/EE,generic,9269933.0,0,734998.0,0.0734635751111127,all sexes; monthly source has no sex breakdown
+combined,2024-07,NET/EE,originator,734998.0,0,734998.0,0.0734635751111127,all sexes; monthly source has no sex breakdown
+combined,2024-07,NET/EE,selective_originator,0.0,0,734998.0,0.0734635751111127,all sexes; monthly source has no sex breakdown
+combined,2024-08,DNG0.5,generic,8121688.5,0,381490.0,0.04486439982413635,all sexes; monthly source has no sex breakdown
+combined,2024-08,DNG0.5,originator,381490.0,0,381490.0,0.04486439982413635,all sexes; monthly source has no sex breakdown
+combined,2024-08,DNG0.5,selective_originator,0.0,0,381490.0,0.04486439982413635,all sexes; monthly source has no sex breakdown
+combined,2024-08,DNG1,generic,16714548.0,1,476352.0,0.027709544002931782,all sexes; monthly source has no sex breakdown
+combined,2024-08,DNG1,originator,476352.0,1,476352.0,0.027709544002931782,all sexes; monthly source has no sex breakdown
+combined,2024-08,DNG1,selective_originator,0.0,0,476352.0,0.027709544002931782,all sexes; monthly source has no sex breakdown
+combined,2024-08,DRSP/EE cyclic,generic,7992012.0,0,826320.0,0.093704795872961,all sexes; monthly source has no sex breakdown
+combined,2024-08,DRSP/EE cyclic,originator,826320.0,0,826320.0,0.093704795872961,all sexes; monthly source has no sex breakdown
+combined,2024-08,NET/EE,generic,8980255.0,0,686005.0,0.07096902007601699,all sexes; monthly source has no sex breakdown
+combined,2024-08,NET/EE,originator,686005.0,0,686005.0,0.07096902007601699,all sexes; monthly source has no sex breakdown
+combined,2024-08,NET/EE,selective_originator,0.0,0,686005.0,0.07096902007601699,all sexes; monthly source has no sex breakdown
+combined,2024-09,DNG0.5,generic,8388597.0,0,364031.0,0.04159105128196926,all sexes; monthly source has no sex breakdown
+combined,2024-09,DNG0.5,originator,364031.0,0,364031.0,0.04159105128196926,all sexes; monthly source has no sex breakdown
+combined,2024-09,DNG0.5,selective_originator,0.0,0,364031.0,0.04159105128196926,all sexes; monthly source has no sex breakdown
+combined,2024-09,DNG1,generic,17267534.0,1,475962.0,0.02682458969754326,all sexes; monthly source has no sex breakdown
+combined,2024-09,DNG1,originator,475962.0,0,475962.0,0.02682458969754326,all sexes; monthly source has no sex breakdown
+combined,2024-09,DNG1,selective_originator,0.0,0,475962.0,0.02682458969754326,all sexes; monthly source has no sex breakdown
+combined,2024-09,DRSP/EE cyclic,generic,7867694.0,0,797756.0,0.09206169327617146,all sexes; monthly source has no sex breakdown
+combined,2024-09,DRSP/EE cyclic,originator,797756.0,0,797756.0,0.09206169327617146,all sexes; monthly source has no sex breakdown
+combined,2024-09,NET/EE,generic,8820620.0,0,657328.0,0.06935340856480748,all sexes; monthly source has no sex breakdown
+combined,2024-09,NET/EE,originator,657328.0,0,657328.0,0.06935340856480748,all sexes; monthly source has no sex breakdown
+combined,2024-09,NET/EE,selective_originator,0.0,0,657328.0,0.06935340856480748,all sexes; monthly source has no sex breakdown
+combined,2024-10,DNG0.5,generic,9366322.0,0,250538.0,0.026051954588088004,all sexes; monthly source has no sex breakdown
+combined,2024-10,DNG0.5,originator,177244.0,0,250538.0,0.026051954588088004,all sexes; monthly source has no sex breakdown
+combined,2024-10,DNG0.5,selective_originator,73294.0,1,250538.0,0.026051954588088004,all sexes; monthly source has no sex breakdown
+combined,2024-10,DNG1,generic,18726202.0,1,360079.0,0.018865854484695053,all sexes; monthly source has no sex breakdown
+combined,2024-10,DNG1,originator,214508.0,1,360079.0,0.018865854484695053,all sexes; monthly source has no sex breakdown
+combined,2024-10,DNG1,selective_originator,145571.0,1,360079.0,0.018865854484695053,all sexes; monthly source has no sex breakdown
+combined,2024-10,DRSP/EE cyclic,generic,8533683.0,0,799953.0,0.08570647066159426,all sexes; monthly source has no sex breakdown
+combined,2024-10,DRSP/EE cyclic,originator,799953.0,0,799953.0,0.08570647066159426,all sexes; monthly source has no sex breakdown
+combined,2024-10,NET/EE,generic,9408240.0,0,534495.0,0.05375734141561653,all sexes; monthly source has no sex breakdown
+combined,2024-10,NET/EE,originator,447436.0,0,534495.0,0.05375734141561653,all sexes; monthly source has no sex breakdown
+combined,2024-10,NET/EE,selective_originator,87059.0,0,534495.0,0.05375734141561653,all sexes; monthly source has no sex breakdown
+combined,2024-11,DNG0.5,generic,9332801.0,0,238019.0,0.024869237954532632,all sexes; monthly source has no sex breakdown
+combined,2024-11,DNG0.5,originator,159754.0,0,238019.0,0.024869237954532632,all sexes; monthly source has no sex breakdown
+combined,2024-11,DNG0.5,selective_originator,78265.0,0,238019.0,0.024869237954532632,all sexes; monthly source has no sex breakdown
+combined,2024-11,DNG1,generic,17824339.0,0,327016.0,0.018016065467288806,all sexes; monthly source has no sex breakdown
+combined,2024-11,DNG1,originator,194906.0,1,327016.0,0.018016065467288806,all sexes; monthly source has no sex breakdown
+combined,2024-11,DNG1,selective_originator,132110.0,0,327016.0,0.018016065467288806,all sexes; monthly source has no sex breakdown
+combined,2024-11,DRSP/EE cyclic,generic,8458198.0,0,762160.0,0.08266056480670274,all sexes; monthly source has no sex breakdown
+combined,2024-11,DRSP/EE cyclic,originator,762160.0,0,762160.0,0.08266056480670274,all sexes; monthly source has no sex breakdown
+combined,2024-11,NET/EE,generic,9259129.0,0,493595.0,0.05061098827363514,all sexes; monthly source has no sex breakdown
+combined,2024-11,NET/EE,originator,409140.0,0,493595.0,0.05061098827363514,all sexes; monthly source has no sex breakdown
+combined,2024-11,NET/EE,selective_originator,84455.0,0,493595.0,0.05061098827363514,all sexes; monthly source has no sex breakdown
+combined,2024-12,DNG0.5,generic,10446946.0,0,255404.0,0.023864291487383612,all sexes; monthly source has no sex breakdown
+combined,2024-12,DNG0.5,originator,174384.0,0,255404.0,0.023864291487383612,all sexes; monthly source has no sex breakdown
+combined,2024-12,DNG0.5,selective_originator,81020.0,0,255404.0,0.023864291487383612,all sexes; monthly source has no sex breakdown
+combined,2024-12,DNG1,generic,19997867.5,0,363734.0,0.017863722556401077,all sexes; monthly source has no sex breakdown
+combined,2024-12,DNG1,originator,216574.0,0,363734.0,0.017863722556401077,all sexes; monthly source has no sex breakdown
+combined,2024-12,DNG1,selective_originator,147160.0,0,363734.0,0.017863722556401077,all sexes; monthly source has no sex breakdown
+combined,2024-12,DRSP/EE cyclic,generic,8980962.0,0,796536.0,0.08146624013628026,all sexes; monthly source has no sex breakdown
+combined,2024-12,DRSP/EE cyclic,originator,796536.0,0,796536.0,0.08146624013628026,all sexes; monthly source has no sex breakdown
+combined,2024-12,NET/EE,generic,9756217.0,0,511451.0,0.04981179757662597,all sexes; monthly source has no sex breakdown
+combined,2024-12,NET/EE,originator,421716.0,0,511451.0,0.04981179757662597,all sexes; monthly source has no sex breakdown
+combined,2024-12,NET/EE,selective_originator,89735.0,0,511451.0,0.04981179757662597,all sexes; monthly source has no sex breakdown
+combined,2025-01,DNG0.5,generic,9301634.0,0,207299.0,0.021800448062889916,all sexes; monthly source has no sex breakdown
+combined,2025-01,DNG0.5,originator,147295.0,0,207299.0,0.021800448062889916,all sexes; monthly source has no sex breakdown
+combined,2025-01,DNG0.5,selective_originator,60004.0,1,207299.0,0.021800448062889916,all sexes; monthly source has no sex breakdown
+combined,2025-01,DNG1,generic,17678848.5,2,309406.0,0.01720044599102153,all sexes; monthly source has no sex breakdown
+combined,2025-01,DNG1,originator,190524.0,1,309406.0,0.01720044599102153,all sexes; monthly source has no sex breakdown
+combined,2025-01,DNG1,selective_originator,118882.0,1,309406.0,0.01720044599102153,all sexes; monthly source has no sex breakdown
+combined,2025-01,DRSP/EE cyclic,generic,8287337.0,0,699309.0,0.07781646233756176,all sexes; monthly source has no sex breakdown
+combined,2025-01,DRSP/EE cyclic,originator,699309.0,0,699309.0,0.07781646233756176,all sexes; monthly source has no sex breakdown
+combined,2025-01,NET/EE,generic,8792237.0,0,418496.0,0.045435688994567534,all sexes; monthly source has no sex breakdown
+combined,2025-01,NET/EE,originator,347530.0,0,418496.0,0.045435688994567534,all sexes; monthly source has no sex breakdown
+combined,2025-01,NET/EE,selective_originator,70966.0,0,418496.0,0.045435688994567534,all sexes; monthly source has no sex breakdown
+combined,2025-02,DNG0.5,generic,9330367.0,0,201147.0,0.02110336301242384,all sexes; monthly source has no sex breakdown
+combined,2025-02,DNG0.5,originator,137331.0,0,201147.0,0.02110336301242384,all sexes; monthly source has no sex breakdown
+combined,2025-02,DNG0.5,selective_originator,63816.0,1,201147.0,0.02110336301242384,all sexes; monthly source has no sex breakdown
+combined,2025-02,DNG1,generic,17291224.6,2,297550.0,0.016917039803330015,all sexes; monthly source has no sex breakdown
+combined,2025-02,DNG1,originator,174222.0,2,297550.0,0.016917039803330015,all sexes; monthly source has no sex breakdown
+combined,2025-02,DNG1,selective_originator,123328.0,0,297550.0,0.016917039803330015,all sexes; monthly source has no sex breakdown
+combined,2025-02,DRSP/EE cyclic,generic,8004281.624,0,649930.0,0.07509985059732115,all sexes; monthly source has no sex breakdown
+combined,2025-02,DRSP/EE cyclic,originator,649930.0,0,649930.0,0.07509985059732115,all sexes; monthly source has no sex breakdown
+combined,2025-02,NET/EE,generic,8390227.0,0,406910.0,0.0462548213128885,all sexes; monthly source has no sex breakdown
+combined,2025-02,NET/EE,originator,338982.0,0,406910.0,0.0462548213128885,all sexes; monthly source has no sex breakdown
+combined,2025-02,NET/EE,selective_originator,67928.0,0,406910.0,0.0462548213128885,all sexes; monthly source has no sex breakdown
+combined,2025-03,DNG0.5,generic,11292680.0,0,238767.0,0.020705727563938854,all sexes; monthly source has no sex breakdown
+combined,2025-03,DNG0.5,originator,160409.0,0,238767.0,0.020705727563938854,all sexes; monthly source has no sex breakdown
+combined,2025-03,DNG0.5,selective_originator,78358.0,0,238767.0,0.020705727563938854,all sexes; monthly source has no sex breakdown
+combined,2025-03,DNG1,generic,20030229.5,2,351668.0,0.017253938206685613,all sexes; monthly source has no sex breakdown
+combined,2025-03,DNG1,originator,214389.0,0,351668.0,0.017253938206685613,all sexes; monthly source has no sex breakdown
+combined,2025-03,DNG1,selective_originator,137279.0,0,351668.0,0.017253938206685613,all sexes; monthly source has no sex breakdown
+combined,2025-03,DRSP/EE cyclic,generic,9250944.0,0,751836.0,0.07516270476807448,all sexes; monthly source has no sex breakdown
+combined,2025-03,DRSP/EE cyclic,originator,751836.0,0,751836.0,0.07516270476807448,all sexes; monthly source has no sex breakdown
+combined,2025-03,NET/EE,generic,9651775.0,0,464343.0,0.04590130324695699,all sexes; monthly source has no sex breakdown
+combined,2025-03,NET/EE,originator,387437.0,0,464343.0,0.04590130324695699,all sexes; monthly source has no sex breakdown
+combined,2025-03,NET/EE,selective_originator,76906.0,0,464343.0,0.04590130324695699,all sexes; monthly source has no sex breakdown
+院外,2024-04,DNG0.5,generic,4748079.0,0,261618.0,0.05222232003252891,all sexes; monthly source has no sex breakdown
+院外,2024-04,DNG0.5,originator,261618.0,0,261618.0,0.05222232003252891,all sexes; monthly source has no sex breakdown
+院外,2024-04,DNG0.5,selective_originator,0.0,0,261618.0,0.05222232003252891,all sexes; monthly source has no sex breakdown
+院外,2024-04,DNG1,generic,11328629.0,0,293856.0,0.025283405399103547,all sexes; monthly source has no sex breakdown
+院外,2024-04,DNG1,originator,293856.0,0,293856.0,0.025283405399103547,all sexes; monthly source has no sex breakdown
+院外,2024-04,DNG1,selective_originator,0.0,0,293856.0,0.025283405399103547,all sexes; monthly source has no sex breakdown
+院外,2024-04,DRSP/EE cyclic,generic,4061916.0,0,394377.0,0.08849889358711377,all sexes; monthly source has no sex breakdown
+院外,2024-04,DRSP/EE cyclic,originator,394377.0,0,394377.0,0.08849889358711377,all sexes; monthly source has no sex breakdown
+院外,2024-04,NET/EE,generic,4443405.0,0,240432.0,0.05133227309148461,all sexes; monthly source has no sex breakdown
+院外,2024-04,NET/EE,originator,240432.0,0,240432.0,0.05133227309148461,all sexes; monthly source has no sex breakdown
+院外,2024-04,NET/EE,selective_originator,0.0,0,240432.0,0.05133227309148461,all sexes; monthly source has no sex breakdown
+院外,2024-05,DNG0.5,generic,4777143.0,0,247907.5,0.04933433007290176,all sexes; monthly source has no sex breakdown
+院外,2024-05,DNG0.5,originator,247907.5,0,247907.5,0.04933433007290176,all sexes; monthly source has no sex breakdown
+院外,2024-05,DNG0.5,selective_originator,0.0,0,247907.5,0.04933433007290176,all sexes; monthly source has no sex breakdown
+院外,2024-05,DNG1,generic,10939403.0,0,301459.5,0.02681818232364287,all sexes; monthly source has no sex breakdown
+院外,2024-05,DNG1,originator,301459.5,0,301459.5,0.02681818232364287,all sexes; monthly source has no sex breakdown
+院外,2024-05,DNG1,selective_originator,0.0,0,301459.5,0.02681818232364287,all sexes; monthly source has no sex breakdown
+院外,2024-05,DRSP/EE cyclic,generic,4077429.0,0,377144.0,0.08466445605448603,all sexes; monthly source has no sex breakdown
+院外,2024-05,DRSP/EE cyclic,originator,377144.0,0,377144.0,0.08466445605448603,all sexes; monthly source has no sex breakdown
+院外,2024-05,NET/EE,generic,4385139.0,0,228964.0,0.04962264604843022,all sexes; monthly source has no sex breakdown
+院外,2024-05,NET/EE,originator,228964.0,0,228964.0,0.04962264604843022,all sexes; monthly source has no sex breakdown
+院外,2024-05,NET/EE,selective_originator,0.0,0,228964.0,0.04962264604843022,all sexes; monthly source has no sex breakdown
+院外,2024-06,DNG0.5,generic,5071642.0,0,269728.0,0.050497905967944554,all sexes; monthly source has no sex breakdown
+院外,2024-06,DNG0.5,originator,269728.0,0,269728.0,0.050497905967944554,all sexes; monthly source has no sex breakdown
+院外,2024-06,DNG0.5,selective_originator,0.0,0,269728.0,0.050497905967944554,all sexes; monthly source has no sex breakdown
+院外,2024-06,DNG1,generic,11487816.0,0,312119.0,0.026450908416020935,all sexes; monthly source has no sex breakdown
+院外,2024-06,DNG1,originator,312119.0,0,312119.0,0.026450908416020935,all sexes; monthly source has no sex breakdown
+院外,2024-06,DNG1,selective_originator,0.0,0,312119.0,0.026450908416020935,all sexes; monthly source has no sex breakdown
+院外,2024-06,DRSP/EE cyclic,generic,4133108.0,0,383368.0,0.08488210720039252,all sexes; monthly source has no sex breakdown
+院外,2024-06,DRSP/EE cyclic,originator,383368.0,0,383368.0,0.08488210720039252,all sexes; monthly source has no sex breakdown
+院外,2024-06,NET/EE,generic,4420948.0,0,228672.0,0.04918079326912737,all sexes; monthly source has no sex breakdown
+院外,2024-06,NET/EE,originator,228672.0,0,228672.0,0.04918079326912737,all sexes; monthly source has no sex breakdown
+院外,2024-06,NET/EE,selective_originator,0.0,0,228672.0,0.04918079326912737,all sexes; monthly source has no sex breakdown
+院外,2024-07,DNG0.5,generic,5582171.0,0,279316.0,0.04765275432667512,all sexes; monthly source has no sex breakdown
+院外,2024-07,DNG0.5,originator,279316.0,0,279316.0,0.04765275432667512,all sexes; monthly source has no sex breakdown
+院外,2024-07,DNG0.5,selective_originator,0.0,0,279316.0,0.04765275432667512,all sexes; monthly source has no sex breakdown
+院外,2024-07,DNG1,generic,12207383.5,0,330159.0,0.02633362957692865,all sexes; monthly source has no sex breakdown
+院外,2024-07,DNG1,originator,330159.0,0,330159.0,0.02633362957692865,all sexes; monthly source has no sex breakdown
+院外,2024-07,DNG1,selective_originator,0.0,0,330159.0,0.02633362957692865,all sexes; monthly source has no sex breakdown
+院外,2024-07,DRSP/EE cyclic,generic,4563811.0,0,398826.0,0.08036574103646912,all sexes; monthly source has no sex breakdown
+院外,2024-07,DRSP/EE cyclic,originator,398826.0,0,398826.0,0.08036574103646912,all sexes; monthly source has no sex breakdown
+院外,2024-07,NET/EE,generic,4720525.0,0,246011.0,0.04953371927637291,all sexes; monthly source has no sex breakdown
+院外,2024-07,NET/EE,originator,246011.0,0,246011.0,0.04953371927637291,all sexes; monthly source has no sex breakdown
+院外,2024-07,NET/EE,selective_originator,0.0,0,246011.0,0.04953371927637291,all sexes; monthly source has no sex breakdown
+院外,2024-08,DNG0.5,generic,5487239.5,0,269366.0,0.04679250645193595,all sexes; monthly source has no sex breakdown
+院外,2024-08,DNG0.5,originator,269366.0,0,269366.0,0.04679250645193595,all sexes; monthly source has no sex breakdown
+院外,2024-08,DNG0.5,selective_originator,0.0,0,269366.0,0.04679250645193595,all sexes; monthly source has no sex breakdown
+院外,2024-08,DNG1,generic,11566918.0,0,310320.0,0.026127286495395648,all sexes; monthly source has no sex breakdown
+院外,2024-08,DNG1,originator,310320.0,0,310320.0,0.026127286495395648,all sexes; monthly source has no sex breakdown
+院外,2024-08,DNG1,selective_originator,0.0,0,310320.0,0.026127286495395648,all sexes; monthly source has no sex breakdown
+院外,2024-08,DRSP/EE cyclic,generic,4493427.0,0,389791.0,0.07982256782310354,all sexes; monthly source has no sex breakdown
+院外,2024-08,DRSP/EE cyclic,originator,389791.0,0,389791.0,0.07982256782310354,all sexes; monthly source has no sex breakdown
+院外,2024-08,NET/EE,generic,4605008.0,0,235052.0,0.04856386077858539,all sexes; monthly source has no sex breakdown
+院外,2024-08,NET/EE,originator,235052.0,0,235052.0,0.04856386077858539,all sexes; monthly source has no sex breakdown
+院外,2024-08,NET/EE,selective_originator,0.0,0,235052.0,0.04856386077858539,all sexes; monthly source has no sex breakdown
+院外,2024-09,DNG0.5,generic,5708344.0,0,255627.0,0.04286187843636396,all sexes; monthly source has no sex breakdown
+院外,2024-09,DNG0.5,originator,255627.0,0,255627.0,0.04286187843636396,all sexes; monthly source has no sex breakdown
+院外,2024-09,DNG0.5,selective_originator,0.0,0,255627.0,0.04286187843636396,all sexes; monthly source has no sex breakdown
+院外,2024-09,DNG1,generic,11985684.0,0,309601.0,0.025180465519912716,all sexes; monthly source has no sex breakdown
+院外,2024-09,DNG1,originator,309601.0,0,309601.0,0.025180465519912716,all sexes; monthly source has no sex breakdown
+院外,2024-09,DNG1,selective_originator,0.0,0,309601.0,0.025180465519912716,all sexes; monthly source has no sex breakdown
+院外,2024-09,DRSP/EE cyclic,generic,4439479.0,0,368480.0,0.07663958864873847,all sexes; monthly source has no sex breakdown
+院外,2024-09,DRSP/EE cyclic,originator,368480.0,0,368480.0,0.07663958864873847,all sexes; monthly source has no sex breakdown
+院外,2024-09,NET/EE,generic,4498468.0,0,218420.0,0.046305954264761,all sexes; monthly source has no sex breakdown
+院外,2024-09,NET/EE,originator,218420.0,0,218420.0,0.046305954264761,all sexes; monthly source has no sex breakdown
+院外,2024-09,NET/EE,selective_originator,0.0,0,218420.0,0.046305954264761,all sexes; monthly source has no sex breakdown
+院外,2024-10,DNG0.5,generic,6422727.0,0,142808.0,0.02175115965416375,all sexes; monthly source has no sex breakdown
+院外,2024-10,DNG0.5,originator,69514.0,0,142808.0,0.02175115965416375,all sexes; monthly source has no sex breakdown
+院外,2024-10,DNG0.5,selective_originator,73294.0,0,142808.0,0.02175115965416375,all sexes; monthly source has no sex breakdown
+院外,2024-10,DNG1,generic,13097844.0,0,204072.0,0.015341549292598148,all sexes; monthly source has no sex breakdown
+院外,2024-10,DNG1,originator,58501.0,0,204072.0,0.015341549292598148,all sexes; monthly source has no sex breakdown
+院外,2024-10,DNG1,selective_originator,145571.0,0,204072.0,0.015341549292598148,all sexes; monthly source has no sex breakdown
+院外,2024-10,DRSP/EE cyclic,generic,4849573.0,0,357408.0,0.06864015827981704,all sexes; monthly source has no sex breakdown
+院外,2024-10,DRSP/EE cyclic,originator,357408.0,0,357408.0,0.06864015827981704,all sexes; monthly source has no sex breakdown
+院外,2024-10,NET/EE,generic,4825950.0,0,140468.0,0.028283563727418835,all sexes; monthly source has no sex breakdown
+院外,2024-10,NET/EE,originator,60696.0,0,140468.0,0.028283563727418835,all sexes; monthly source has no sex breakdown
+院外,2024-10,NET/EE,selective_originator,79772.0,0,140468.0,0.028283563727418835,all sexes; monthly source has no sex breakdown
+院外,2024-11,DNG0.5,generic,6319988.0,0,136387.0,0.021124392557743316,all sexes; monthly source has no sex breakdown
+院外,2024-11,DNG0.5,originator,60032.0,0,136387.0,0.021124392557743316,all sexes; monthly source has no sex breakdown
+院外,2024-11,DNG0.5,selective_originator,76355.0,0,136387.0,0.021124392557743316,all sexes; monthly source has no sex breakdown
+院外,2024-11,DNG1,generic,12238164.0,0,186602.0,0.015018552462074538,all sexes; monthly source has no sex breakdown
+院外,2024-11,DNG1,originator,55672.0,1,186602.0,0.015018552462074538,all sexes; monthly source has no sex breakdown
+院外,2024-11,DNG1,selective_originator,130930.0,0,186602.0,0.015018552462074538,all sexes; monthly source has no sex breakdown
+院外,2024-11,DRSP/EE cyclic,generic,4792299.0,0,337183.0,0.06573431781220794,all sexes; monthly source has no sex breakdown
+院外,2024-11,DRSP/EE cyclic,originator,337183.0,0,337183.0,0.06573431781220794,all sexes; monthly source has no sex breakdown
+院外,2024-11,NET/EE,generic,4732789.0,0,129973.0,0.026728225646247956,all sexes; monthly source has no sex breakdown
+院外,2024-11,NET/EE,originator,53001.0,0,129973.0,0.026728225646247956,all sexes; monthly source has no sex breakdown
+院外,2024-11,NET/EE,selective_originator,76972.0,0,129973.0,0.026728225646247956,all sexes; monthly source has no sex breakdown
+院外,2024-12,DNG0.5,generic,7151146.0,0,142957.0,0.01959898290440922,all sexes; monthly source has no sex breakdown
+院外,2024-12,DNG0.5,originator,63085.0,0,142957.0,0.01959898290440922,all sexes; monthly source has no sex breakdown
+院外,2024-12,DNG0.5,selective_originator,79872.0,0,142957.0,0.01959898290440922,all sexes; monthly source has no sex breakdown
+院外,2024-12,DNG1,generic,13884469.5,0,206356.0,0.014644706231015351,all sexes; monthly source has no sex breakdown
+院外,2024-12,DNG1,originator,60668.0,0,206356.0,0.014644706231015351,all sexes; monthly source has no sex breakdown
+院外,2024-12,DNG1,selective_originator,145688.0,0,206356.0,0.014644706231015351,all sexes; monthly source has no sex breakdown
+院外,2024-12,DRSP/EE cyclic,generic,5100324.0,0,364956.0,0.06677718250483049,all sexes; monthly source has no sex breakdown
+院外,2024-12,DRSP/EE cyclic,originator,364956.0,0,364956.0,0.06677718250483049,all sexes; monthly source has no sex breakdown
+院外,2024-12,NET/EE,generic,5028410.0,0,142549.0,0.027567226891568857,all sexes; monthly source has no sex breakdown
+院外,2024-12,NET/EE,originator,60143.0,0,142549.0,0.027567226891568857,all sexes; monthly source has no sex breakdown
+院外,2024-12,NET/EE,selective_originator,82406.0,0,142549.0,0.027567226891568857,all sexes; monthly source has no sex breakdown
+院外,2025-01,DNG0.5,generic,6333352.0,0,110340.0,0.01712372348026566,all sexes; monthly source has no sex breakdown
+院外,2025-01,DNG0.5,originator,50336.0,0,110340.0,0.01712372348026566,all sexes; monthly source has no sex breakdown
+院外,2025-01,DNG0.5,selective_originator,60004.0,0,110340.0,0.01712372348026566,all sexes; monthly source has no sex breakdown
+院外,2025-01,DNG1,generic,12345042.5,1,164772.0,0.013171418329184658,all sexes; monthly source has no sex breakdown
+院外,2025-01,DNG1,originator,45890.0,1,164772.0,0.013171418329184658,all sexes; monthly source has no sex breakdown
+院外,2025-01,DNG1,selective_originator,118882.0,0,164772.0,0.013171418329184658,all sexes; monthly source has no sex breakdown
+院外,2025-01,DRSP/EE cyclic,generic,4707900.0,0,315212.0,0.06275233361310678,all sexes; monthly source has no sex breakdown
+院外,2025-01,DRSP/EE cyclic,originator,315212.0,0,315212.0,0.06275233361310678,all sexes; monthly source has no sex breakdown
+院外,2025-01,NET/EE,generic,4489625.0,0,113118.0,0.024576214661561596,all sexes; monthly source has no sex breakdown
+院外,2025-01,NET/EE,originator,46625.0,0,113118.0,0.024576214661561596,all sexes; monthly source has no sex breakdown
+院外,2025-01,NET/EE,selective_originator,66493.0,0,113118.0,0.024576214661561596,all sexes; monthly source has no sex breakdown
+院外,2025-02,DNG0.5,generic,6325099.0,0,108753.0,0.016903248629281494,all sexes; monthly source has no sex breakdown
+院外,2025-02,DNG0.5,originator,44937.0,0,108753.0,0.016903248629281494,all sexes; monthly source has no sex breakdown
+院外,2025-02,DNG0.5,selective_originator,63816.0,0,108753.0,0.016903248629281494,all sexes; monthly source has no sex breakdown
+院外,2025-02,DNG1,generic,12012824.0,1,167577.0,0.0137579214346063,all sexes; monthly source has no sex breakdown
+院外,2025-02,DNG1,originator,45547.0,1,167577.0,0.0137579214346063,all sexes; monthly source has no sex breakdown
+院外,2025-02,DNG1,selective_originator,122030.0,0,167577.0,0.0137579214346063,all sexes; monthly source has no sex breakdown
+院外,2025-02,DRSP/EE cyclic,generic,4574809.024,0,291069.0,0.059818392192397464,all sexes; monthly source has no sex breakdown
+院外,2025-02,DRSP/EE cyclic,originator,291069.0,0,291069.0,0.059818392192397464,all sexes; monthly source has no sex breakdown
+院外,2025-02,NET/EE,generic,4342018.0,0,110642.0,0.024848517515372832,all sexes; monthly source has no sex breakdown
+院外,2025-02,NET/EE,originator,46746.0,0,110642.0,0.024848517515372832,all sexes; monthly source has no sex breakdown
+院外,2025-02,NET/EE,selective_originator,63896.0,0,110642.0,0.024848517515372832,all sexes; monthly source has no sex breakdown
+院外,2025-03,DNG0.5,generic,7775941.0,0,128664.0,0.016277094174851243,all sexes; monthly source has no sex breakdown
+院外,2025-03,DNG0.5,originator,51892.0,0,128664.0,0.016277094174851243,all sexes; monthly source has no sex breakdown
+院外,2025-03,DNG0.5,selective_originator,76772.0,0,128664.0,0.016277094174851243,all sexes; monthly source has no sex breakdown
+院外,2025-03,DNG1,generic,13987438.5,1,195214.0,0.013764279989233326,all sexes; monthly source has no sex breakdown
+院外,2025-03,DNG1,originator,59069.0,0,195214.0,0.013764279989233326,all sexes; monthly source has no sex breakdown
+院外,2025-03,DNG1,selective_originator,136145.0,0,195214.0,0.013764279989233326,all sexes; monthly source has no sex breakdown
+院外,2025-03,DRSP/EE cyclic,generic,5331874.0,0,347001.0,0.061103827782791484,all sexes; monthly source has no sex breakdown
+院外,2025-03,DRSP/EE cyclic,originator,347001.0,0,347001.0,0.061103827782791484,all sexes; monthly source has no sex breakdown
+院外,2025-03,NET/EE,generic,4998478.0,0,126199.0,0.024625747144649313,all sexes; monthly source has no sex breakdown
+院外,2025-03,NET/EE,originator,53388.0,0,126199.0,0.024625747144649313,all sexes; monthly source has no sex breakdown
+院外,2025-03,NET/EE,selective_originator,72811.0,0,126199.0,0.024625747144649313,all sexes; monthly source has no sex breakdown
