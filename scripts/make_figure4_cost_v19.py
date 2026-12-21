@@ -112,7 +112,7 @@ def draw_formulations(fig, ax, table):
     ax.set(xlabel="Fiscal year", ylabel=Y_LABEL, ylim=(0, 2500),
            yticks=range(0, 2501, 500), xlim=(2013.7, 2024.3), xticks=list(YEARS))
     # Keep the source-series keys stable for t15 and artist checks.
-    labels = ["flexible DRSP/EE" if line.get_label() == FORMULATIONS[("DRSP/EE", "flexible")]
+    labels = ["Flexible DRSP/EE" if line.get_label() == FORMULATIONS[("DRSP/EE", "flexible")]
               else line.get_label() for line in handles]
     fig.legend(handles=handles, labels=labels, loc="lower center", bbox_to_anchor=(.52, .01),
                ncol=2, frameon=False, fontsize=9, columnspacing=1.6, handlelength=2,

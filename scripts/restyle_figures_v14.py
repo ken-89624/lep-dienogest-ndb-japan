@@ -138,7 +138,7 @@ def main():
         endpoint(ax, a, [4, 0, 0, 0, 0][j])
     ax.set(
         xticks=range(9),
-        xticklabels=[a[:-1] for a in AGES],
+        xticklabels=[a[:-1].replace('-', '–') for a in AGES],
         xlabel='Age (years)',
         ylabel='DNG 0.5 mg share (%)',
         ylim=(0, 100),
@@ -153,7 +153,7 @@ def main():
         bottom += z
     ax.set(
         xticks=range(9),
-        xticklabels=[a[:-1] for a in AGES],
+        xticklabels=[a[:-1].replace('-', '–') for a in AGES],
         xlabel='Age (years)',
         ylabel='Population-equivalent use (%)',
         ylim=(0, 10),

@@ -62,13 +62,13 @@ data/
 
 ### Ministry of Health, Labour and Welfare (MHLW) — NDB Open Data
 
-Start at the [MHLW NDB Open Data release index](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177182.html). Select outpatient oral prescription drugs (処方薬, 内服 or 内服薬) for both in-house dispensing (外来・院内) and external dispensing (外来・院外). Use **tablet quantity** tables by sex, age and therapeutic class (性年齢別薬効分類別数量). The FY2024 monthly files give quantities by month of care and therapeutic class (診療月別薬効分類別数量). Patient-count and prefecture tables are outside the analysis.
+Start at the [MHLW NDB Open Data release index](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177182.html). Select outpatient oral prescription drugs (処方薬, 内服 or 内服薬) for both in-house dispensing (外来・院内) and out-of-hospital dispensing (外来・院外). Use **tablet quantity** tables by sex, age and therapeutic class (性年齢別薬効分類別数量). The FY2024 monthly files give quantities by month of care and therapeutic class (診療月別薬効分類別数量). Patient-count and prefecture tables are outside the analysis.
 
 | Release and period | Workbooks | Use |
 | --- | ---: | --- |
 | [1–9](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177182.html), FY2014–2022 | 18 | Two sex/age tables per FY, in order from release 1 (FY2014) to 9 (FY2022). Main series. |
 | [10](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00016.html), FY2023 | 2 | [Archive excluding public-expense-only claims](https://www.mhlw.go.jp/content/12400000/001499737.zip). Place both sex/age tables in the `公費含まない` subdirectory for the main series. |
-| [10](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00016.html), FY2023 | 2 | Inclusive [external](https://www.mhlw.go.jp/content/12400000/001495390.xlsx) and [in-house](https://www.mhlw.go.jp/content/12400000/001495396.xlsx) sex/age tables at the root of the NDB directory. Sensitivity analysis only. |
+| [10](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00016.html), FY2023 | 2 | Inclusive [out-of-hospital](https://www.mhlw.go.jp/content/12400000/001495390.xlsx) and [in-house](https://www.mhlw.go.jp/content/12400000/001495396.xlsx) sex/age tables at the root of the NDB directory. Sensitivity analysis only. |
 | [11](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html), FY2024 | 4 | Excluding public-expense-only claims. Two sex/age tables for the main analyses and two monthly tables for the monthly analysis outside the article. |
 | [11](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177221_00017.html), FY2024 | 4 | Including public-expense-only claims. Two sex/age tables for sensitivity analysis. The two monthly tables enter only the manifest and worksheet-note checks. |
 | [12](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000177182.html) (`r12` in the study manifest), April, May and June 2025 | 6 | Two inclusive sex/age tables per month for the separate three-month reference. |
@@ -89,7 +89,7 @@ Use [Population Estimates](https://www.stat.go.jp/data/jinsui/2.html), Table 3, 
 
 [config/fee_points_scenario_v14.csv](config/fee_points_scenario_v14.csv) contains the 19 fixed point values and item locators, including alternatives. The driver verifies all 19 rows. For FY2014, dispensing_21 and dispensing_28 apply to 21 and 28 dosing days. No fee-schedule PDFs are needed at runtime. The source records identify the FY2014 [medical schedule, Part 1](https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000041341.pdf), [Part 5](https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000041347.pdf) and [dispensing schedule](https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000039461.pdf), and the FY2024 [medical](https://www.mhlw.go.jp/content/12404000/001251499.pdf) and [dispensing](https://www.mhlw.go.jp/content/12404000/001218733.pdf) schedules.
 
-The scenario applies standardized follow-up and external dispensing fees to combined-setting drug estimates. It assumes one oral drug, the outpatient management add-on, no other add-ons or tests, JPY 10 per point and a 30% patient share. It uses the June 2024 schedule for the FY2024 scenario without weighting by month. The gynecological management fee is a separate reference calculation and is excluded from totals.
+The scenario applies standardized follow-up and out-of-hospital dispensing fees to combined-setting drug estimates. It assumes one oral drug, the outpatient management add-on, no other add-ons or tests, JPY 10 per point and a 30% patient share. It uses the June 2024 schedule for the FY2024 scenario without weighting by month. The gynecological management fee is a separate reference calculation and is excluded from totals.
 
 The [FY2014 dispensing instructions](https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000041239.pdf#page=5) specify actual dosing days for prescriptions with tablet-free intervals (item 01, oral drugs). In t14 and its supporting detail t16 we use the scheduled dosing days for each FY2014 LEP formulation. Both NET/EE formulations have 21 dosing days and 7 tablet-free days (71 points for 15–21 days). We count the four placebo tablets in cyclic DRSP/EE as dosing days (28 days, 81 points for 22–30 days). These are modeled schedules. The aggregate data do not identify actual intake or billing.
 
@@ -106,7 +106,7 @@ In [t16_dispensing_days_sensitivity.csv](output/tables/t16_dispensing_days_sensi
 | 1 | `run_all.py` | Reads NDB source rows in therapeutic classes 248 and 249, assigns products, converts tablets to treatment-months and produces t1–t8, reference shares and quality checks. Calls both modules below. |
 | 1a | `sensitivity_additions.py` | Reads the FY2024 inclusive release, compares it with the main series (t9), evaluates suppression scenarios (t10) and records cell A1 for all 36 NDB files. |
 | 1b | `fy2023_switch.py` | Produces the FY2023 parallel-release comparison (t11), reconstructs the previous inclusive series and checks the effect of changing the FY2023 source. |
-| 2 | `selective_by_setting_v8.py` | Uses t6 for October 2024 through March 2025 to build t12. Computes in-house quantities as combined minus external quantities. |
+| 2 | `selective_by_setting_v8.py` | Uses t6 for October 2024 through March 2025 to build t12. Computes in-house quantities as combined minus out-of-hospital quantities. |
 | 3 | `population_rates_v12.py` | Uses t1, t2 and population workbooks to build t13 and check quantities outside ages 10–54. |
 | 4 | `total_copay_scenario_v14.py` | Uses t4, t7 and the fixed fee points to build six scenarios and a reference-only row in t14. |
 | 4 (called by t14) | `dispensing_days_sensitivity.py` | Uses t4, t7 and the full fee configuration to build t16 for the FY2014 28-day LEP prescription. |
@@ -132,13 +132,13 @@ The files in [output/tables](output/tables/) retain the original numerical preci
 | Table S3 | `reference_2025AprJun_shares.csv`. |
 | Table S5 | t14 standardized total copayment scenarios and the reference-only gynecological management fee. |
 | Dosing-day calculation for Table S5 | `t16_dispensing_days_sensitivity.csv` gives the FY2014 28-day LEP calculation underpinning t14 and the change to FY2024. |
-| Table S6 | Annual `qc_masked_cells.csv`. |
+| Table S6 | `qc_masked_cells.csv` (the annual series, the FY2023 inclusive release and the April–June 2025 reference). |
 | Table S9 | t8 alternative conversions. |
 | Table S10 | t11 and t9 for the two parallel releases. |
 | Table S11 | t10 suppression scenarios. |
 | Not in the article | t6 monthly tablet quantities and originator shares (both sexes), t12 selective-care fractions, `qc_monthly_masked_cells.csv` and the `Figure5_selective_care` files. |
 
-The repository rebuilds the analytical tables and figures. Manuscript layout, product-history text and a formatted supplementary workbook are outside the pipeline. The two `long_*.csv` files retain product-by-age aggregate rows. The `qc_*.csv` files cover exclusions, source totals, suppression, list-price notes, the FY2023 switch and age coverage. The three `source_manifest*.csv` files record relative workbook names and SHA-256 digests. The CSVs use UTF-8 with a byte-order mark except for t15, which uses plain UTF-8. The fee configuration, its copy in `output/tables/` and t14 use CRLF. The other CSVs, including t16, use LF. Git attributes preserve these bytes.
+The repository rebuilds the analytical tables and figures. Manuscript layout, product-history text and a formatted supplementary workbook are outside the pipeline. The article's supplementary workbook shows English renderings of the Japanese product names, source filenames and worksheet notes, while the CSVs here keep the original Japanese text. [docs/supplementary_workbook_translations.tsv](docs/supplementary_workbook_translations.tsv) lists the 129 pairs. In the workbook, the setting labels read In-house and Out-of-hospital (院内 and 院外 in the CSVs), and the Table S8 label for the flexible regimen reads Flexible DRSP/EE. The two `long_*.csv` files retain product-by-age aggregate rows. The `qc_*.csv` files cover exclusions, source totals, suppression, list-price notes, the FY2023 switch and age coverage. The three `source_manifest*.csv` files record relative workbook names and SHA-256 digests. The CSVs use UTF-8 with a byte-order mark except for t15, which uses plain UTF-8. The fee configuration, its copy in `output/tables/` and t14 use CRLF. The other CSVs, including t16, use LF. Git attributes preserve these bytes.
 
 ### Interpretation
 
@@ -178,4 +178,4 @@ The monthly FY2024 analysis of originator shares around the introduction of sele
 
 The code is released under the [MIT License](LICENSE). The CSV tables in `output/tables/` are derived from the NDB Open Data published by the Ministry of Health, Labour and Welfare and the Population Estimates of the Statistics Bureau of Japan; please cite those sources and the article when you use them.
 
-The Figure 4D legend displays flexible DRSP/EE. The t15 category and plotted-series identifiers keep the original product-specific label for compatibility with the data checks.
+The Figure 4D legend displays Flexible DRSP/EE. The t15 category and plotted-series identifiers keep the original product-specific label for compatibility with the data checks.
